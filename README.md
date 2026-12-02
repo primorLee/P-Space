@@ -39,6 +39,8 @@ visible in the activations, and in which every physical parameter is a line.
 
 ## Release plan
 
+Code, post-trained models and data will be released by the **end of December 2026**.
+
 - [x] Project page
 - [ ] arXiv paper
 - [ ] Rendering, post-training and analysis code
