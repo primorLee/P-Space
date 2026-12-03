@@ -5,17 +5,17 @@
 <h2 align="center">P-Space: Can Post-Training Teach World Models Physics?</h2>
 
 <p align="center">
-  Wenzhen Li<sup>1,*</sup> · Xiaofang Wu<sup>2,*</sup> · Weitao Ma<sup>3,*</sup> · Haojian Huang<sup>4,5,*</sup> · Yunlong Jia<sup>6,*</sup> ·
-  Chenxu Zhang<sup>7,*</sup> · Qiang Huang<sup>8</sup> · Qichao Zhao<sup>9</sup> · Chenpeng Wang<sup>10</sup> · Peiwen Wu<sup>11</sup> ·
-  Ming Li<sup>12</sup> · Lei Zhang<sup>13</sup> · Xinjie Zhi<sup>11</sup> · Wei Zhai<sup>8,†</sup> · Dongfu Yin<sup>14,†</sup>
+  Wenzhen Li<sup>1,*</sup> · Xiaofang Wu<sup>2,*</sup> · Weitao Ma<sup>3,*</sup> · Haojian Huang<sup>4,5,*</sup> · Qiang Huang<sup>6</sup> ·
+  Qichao Zhao<sup>7</sup> · Chenxu Zhang<sup>8</sup> · Chenpeng Wang<sup>9</sup> · Peiwen Wu<sup>10</sup> · Ming Li<sup>11</sup> ·
+  Lei Zhang<sup>12</sup> · Xinjie Zhi<sup>10</sup> · Wei Zhai<sup>6,†</sup> · Dongfu Yin<sup>13,†</sup>
 </p>
 
 <p align="center">
-  <sup>1</sup>University of Macau · <sup>2</sup>Hunan University · <sup>3</sup>City University of Hong Kong (Dongguan) ·
-  <sup>4</sup>The University of Hong Kong · <sup>5</sup>The Hong Kong University of Science and Technology (GZ) · <sup>6</sup>University of Southern California · <sup>7</sup>Imperial College London ·
-  <sup>8</sup>Fudan University · <sup>9</sup>Tsinghua University · <sup>10</sup>Yixin · <sup>11</sup>Southern University of Science and Technology ·
-  <sup>12</sup>The Hong Kong University of Science and Technology · <sup>13</sup>X Star Technology ·
-  <sup>14</sup>Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ)
+  <sup>1</sup>University of Macau · <sup>2</sup>Hunan University · <sup>3</sup>City University of Hong Kong ·
+  <sup>4</sup>The University of Hong Kong · <sup>5</sup>The Hong Kong University of Science and Technology (GZ) · <sup>6</sup>Fudan University ·
+  <sup>7</sup>Tsinghua University · <sup>8</sup>Imperial College London · <sup>9</sup>Yixin ·
+  <sup>10</sup>Southern University of Science and Technology · <sup>11</sup>The Hong Kong University of Science and Technology · <sup>12</sup>X Star Technology ·
+  <sup>13</sup>Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ)
   <br>
   <sup>*</sup>Equal contribution · <sup>†</sup>Corresponding author · Project lead: Wenzhen Li
 </p>
@@ -53,9 +53,9 @@ Code, post-trained models and data will be released by the **end of December 202
 @article{li2026pspace,
   title   = {P-Space: Can Post-Training Teach World Models Physics?},
   author  = {Li, Wenzhen and Wu, Xiaofang and Ma, Weitao and Huang, Haojian
-             and Jia, Yunlong and Zhang, Chenxu and Huang, Qiang and Zhao, Qichao
-             and Wang, Chenpeng and Wu, Peiwen and Li, Ming and Zhang, Lei
-             and Zhi, Xinjie and Zhai, Wei and Yin, Dongfu},
+             and Huang, Qiang and Zhao, Qichao and Zhang, Chenxu and Wang, Chenpeng
+             and Wu, Peiwen and Li, Ming and Zhang, Lei and Zhi, Xinjie
+             and Zhai, Wei and Yin, Dongfu},
   journal = {arXiv preprint},
   year    = {2026}
 }
