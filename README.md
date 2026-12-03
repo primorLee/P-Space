@@ -12,7 +12,7 @@
 
 <p align="center">
   <sup>1</sup>University of Macau · <sup>2</sup>Hunan University · <sup>3</sup>City University of Hong Kong (Dongguan) ·
-  <sup>4</sup>The University of Hong Kong · <sup>5</sup>The Hong Kong University of Science and Technology (Guangzhou) · <sup>6</sup>University of Southern California · <sup>7</sup>Imperial College London ·
+  <sup>4</sup>The University of Hong Kong · <sup>5</sup>The Hong Kong University of Science and Technology (GZ) · <sup>6</sup>University of Southern California · <sup>7</sup>Imperial College London ·
   <sup>8</sup>Fudan University · <sup>9</sup>Tsinghua University · <sup>10</sup>Yixin · <sup>11</sup>Southern University of Science and Technology ·
   <sup>12</sup>The Hong Kong University of Science and Technology · <sup>13</sup>X Star Technology ·
   <sup>14</sup>Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ)
