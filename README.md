@@ -5,17 +5,17 @@
 <h2 align="center">P-Space: Can Post-Training Teach World Models Physics?</h2>
 
 <p align="center">
-  Wenzhen Li<sup>1,*</sup> · Xiaofang Wu<sup>2,*</sup> · Weitao Ma<sup>3,*</sup> · Haojian Huang<sup>4,*</sup> · Yunlong Jia<sup>5,*</sup> ·
-  Chenxu Zhang<sup>6,*</sup> · Qiang Huang<sup>7</sup> · Qichao Zhao<sup>8</sup> · Chenpeng Wang<sup>9</sup> · Peiwen Wu<sup>10</sup> ·
-  Ming Li<sup>11</sup> · Lei Zhang<sup>12</sup> · Xinjie Zhi<sup>10</sup> · Wei Zhai<sup>7,†</sup> · Dongfu Yin<sup>13,†</sup>
+  Wenzhen Li<sup>1,*</sup> · Xiaofang Wu<sup>2,*</sup> · Weitao Ma<sup>3,*</sup> · Haojian Huang<sup>4,5,*</sup> · Yunlong Jia<sup>6,*</sup> ·
+  Chenxu Zhang<sup>7,*</sup> · Qiang Huang<sup>8</sup> · Qichao Zhao<sup>9</sup> · Chenpeng Wang<sup>10</sup> · Peiwen Wu<sup>11</sup> ·
+  Ming Li<sup>12</sup> · Lei Zhang<sup>13</sup> · Xinjie Zhi<sup>11</sup> · Wei Zhai<sup>8,†</sup> · Dongfu Yin<sup>14,†</sup>
 </p>
 
 <p align="center">
   <sup>1</sup>University of Macau · <sup>2</sup>Hunan University · <sup>3</sup>City University of Hong Kong (Dongguan) ·
-  <sup>4</sup>The University of Hong Kong · <sup>5</sup>University of Southern California · <sup>6</sup>Imperial College London ·
-  <sup>7</sup>Fudan University · <sup>8</sup>Tsinghua University · <sup>9</sup>Yixin · <sup>10</sup>Southern University of Science and Technology ·
-  <sup>11</sup>The Hong Kong University of Science and Technology · <sup>12</sup>X Star Technology ·
-  <sup>13</sup>Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ)
+  <sup>4</sup>The University of Hong Kong · <sup>5</sup>The Hong Kong University of Science and Technology (Guangzhou) · <sup>6</sup>University of Southern California · <sup>7</sup>Imperial College London ·
+  <sup>8</sup>Fudan University · <sup>9</sup>Tsinghua University · <sup>10</sup>Yixin · <sup>11</sup>Southern University of Science and Technology ·
+  <sup>12</sup>The Hong Kong University of Science and Technology · <sup>13</sup>X Star Technology ·
+  <sup>14</sup>Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ)
   <br>
   <sup>*</sup>Equal contribution · <sup>†</sup>Corresponding author · Project lead: Wenzhen Li
 </p>
